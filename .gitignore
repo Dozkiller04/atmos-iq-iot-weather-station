@@ -7,3 +7,4 @@ telegram_setup.py
 weather_data.csv
 alert_history.csv
 secrets.h
+mosquitto.conf
